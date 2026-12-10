@@ -1,0 +1,12 @@
+{
+  "name": "ai-flow",
+  "owner": { "name": "AdrianoPistoia" },
+  "description": "AI-Flow plugin: generate and iterate flow diagrams from Claude Code",
+  "plugins": [
+    {
+      "name": "ai-flow",
+      "source": "./plugin",
+      "description": "Generate and iterate AI-Flow diagrams (*.flow.json) from Claude Code"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "ai-flow",
+  "version": "0.1.0",
+  "description": "Generate and iterate AI-Flow diagrams (*.flow.json) from Claude Code. Open the result in the AI-Flow web/mobile app.",
+  "author": { "name": "AdrianoPistoia" },
+  "license": "MIT"
+}
